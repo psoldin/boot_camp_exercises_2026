@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,income,Won the institute bake sale,2364.33,2607.5
+2,income,Old photomultipliers sold on eBay,457.06,599.99
+3,outcome,Replacement for dropped Dewar,1293.06,920.42
+4,income,Undergrad tuition for detector tour,492.8,690.46
+5,outcome,Liquid argon refill,690.46,277.24
+6,outcome,Rented forklift for module install,2330.8,1852.42
+7,income,Undergrad tuition for detector tour,1667.41,1944.99
+8,income,Industry sponsorship Acme Cryogenics,-51.68,249.45
+9,income,DFG grant disbursement,249.45,457.06
+10,outcome,Tungsten absorber plates,277.24,-270.86
+11,income,Old photomultipliers sold on eBay,348.06,492.8
+12,outcome,Scintillator panels,2800.0,2364.33
+13,outcome,Liquid argon refill,1725.28,1315.95
+14,income,BMBF funding installment,1410.43,1667.41
+15,outcome,Tungsten absorber plates,920.42,728.12
+16,income,BMBF funding installment,2194.45,2330.8
+17,outcome,Calibration laser system,3142.25,2674.62
+18,income,Scrap copper from decommissioned magnet,2607.5,2869.98
+19,income,Won the institute bake sale,1549.32,1725.28
+20,outcome,Replacement for dropped Dewar,1852.42,1410.43
+21,income,DFG grant disbursement,1016.58,1293.06
+22,income,Old photomultipliers sold on eBay,-270.86,-51.68
+23,outcome,Magnet quench cleanup,2674.62,2433.65
+24,outcome,Emergency pizza for detector commissioning,1036.58,1016.58
+25,income,Scrap copper from decommissioned magnet,2869.98,3142.25
+26,income,CERN collaboration rebate,2433.65,2559.84
+27,outcome,Vacuum pump repair,2559.84,2194.45
+28,outcome,Cryostat maintenance,1315.95,1036.58
+29,outcome,Vacuum pump repair,728.12,348.06
+30,outcome,PhD student stipend,1944.99,1549.32

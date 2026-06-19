@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,Calibration laser system,5115.23,4970.64
+2,income,BMBF funding installment,4852.12,5008.47
+3,income,Patent royalties (calorimeter design),5151.68,5292.31
+4,income,Scrap copper from decommissioned magnet,5329.63,5444.04
+5,income,Undergrad tuition for detector tour,4685.83,4896.72
+6,outcome,Emergency pizza for detector commissioning,4687.94,4662.52
+7,income,Won the institute bake sale,5079.67,5277.3
+8,income,Surplus liquid argon resold,4947.98,5115.23
+9,outcome,Optical fiber spools,4840.02,4680.8
+10,outcome,Superconducting cable,4680.8,4526.35
+11,outcome,DAQ server cluster,5337.58,5151.68
+12,income,DFG grant disbursement,4885.64,5070.33
+13,outcome,Superconducting cable,4852.68,4685.83
+14,income,Conference travel reimbursement,4662.52,4861.99
+15,income,ERC starting grant tranche,4861.99,5047.4
+16,outcome,Emergency pizza for detector commissioning,5292.31,5268.81
+17,income,CERN collaboration rebate,5122.41,5337.58
+18,income,DFG grant disbursement,5046.33,5242.24
+19,outcome,Emergency pizza for detector commissioning,4896.72,4885.64
+20,outcome,Rented forklift for module install,5047.4,4838.37
+21,income,Won the institute bake sale,5242.24,5329.63
+22,income,CERN collaboration rebate,4526.35,4687.94
+23,income,Won the institute bake sale,4636.57,4852.68
+24,outcome,Rented forklift for module install,5070.33,4852.12
+25,outcome,Vacuum pump repair,5444.04,5079.67
+26,outcome,Vacuum pump repair,4970.64,4820.03
+27,outcome,Liquid argon refill,4838.37,4636.57
+28,outcome,Liquid helium delivery,5268.81,5046.33
+29,income,Undergrad tuition for detector tour,5008.47,5122.41
+30,outcome,Tungsten absorber plates,5277.3,4947.98

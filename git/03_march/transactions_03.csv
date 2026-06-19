@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,Emergency pizza for detector commissioning,5477.91,5461.19
+2,income,Won the institute bake sale,5647.31,5971.27
+3,outcome,Emergency pizza for detector commissioning,5498.05,5477.91
+4,outcome,Rented forklift for module install,5971.27,5732.17
+5,income,Patent royalties (calorimeter design),5561.64,5773.05
+6,outcome,Emergency pizza for detector commissioning,5519.35,5498.05
+7,income,Old photomultipliers sold on eBay,5110.25,5302.96
+8,outcome,Emergency pizza for detector commissioning,5512.59,5487.37
+9,outcome,Emergency pizza for detector commissioning,5637.79,5619.02
+10,outcome,Cherenkov radiator tiles,5732.17,5376.97
+11,income,BMBF funding installment,5468.57,5806.53
+12,income,Old photomultipliers sold on eBay,5499.98,5836.6
+13,income,DFG grant disbursement,5038.88,5180.01
+14,outcome,Clean room consumables,6097.14,5512.59
+15,outcome,Replacement for dropped Dewar,5302.96,5038.88
+16,outcome,Cryostat maintenance,5376.97,5101.02
+17,income,CERN collaboration rebate,5180.01,5427.83
+18,income,Industry sponsorship Acme Cryogenics,5461.19,5647.31
+19,outcome,Emergency pizza for detector commissioning,5427.83,5414.16
+20,income,Conference travel reimbursement,5288.1,5468.57
+21,outcome,Emergency pizza for detector commissioning,5487.37,5463.19
+22,outcome,Vacuum pump repair,5635.57,5110.25
+23,income,Undergrad tuition for detector tour,5806.53,6097.14
+24,income,Old photomultipliers sold on eBay,5250.7,5519.35
+25,income,BMBF funding installment,5463.19,5635.57
+26,outcome,Liquid helium delivery,5836.6,5561.64
+27,outcome,Lead bricks for shielding,5773.05,5250.7
+28,income,Undergrad tuition for detector tour,5414.16,5637.79
+29,income,Industry sponsorship Acme Cryogenics,5101.02,5288.1
+30,income,Industry sponsorship Acme Cryogenics,5619.02,5749.97

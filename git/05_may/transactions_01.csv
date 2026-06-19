@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,High-voltage power supplies,-4966.02,-5278.29
+2,outcome,Superconducting cable,-5417.24,-5869.2
+3,outcome,PhD student stipend,-3995.29,-4354.47
+4,outcome,Calibration laser system,-3569.86,-3863.04
+5,income,Industry sponsorship Acme Cryogenics,-5869.2,-5609.03
+6,income,ERC starting grant tranche,-4512.79,-4162.46
+7,income,Industry sponsorship Acme Cryogenics,-5762.12,-5610.78
+8,income,Surplus liquid argon resold,-3505.76,-3311.1
+9,outcome,Scintillator panels,-3311.1,-3569.86
+10,income,BMBF funding installment,-5610.78,-5455.74
+11,outcome,Clean room consumables,-5433.6,-5865.76
+12,income,DFG grant disbursement,-4162.46,-3995.29
+13,income,Patent royalties (calorimeter design),-5554.09,-5413.83
+14,outcome,Cherenkov radiator tiles,-5455.74,-6000.0
+15,income,Undergrad tuition for detector tour,-5609.03,-5433.6
+16,income,DFG grant disbursement,-4354.47,-4038.31
+17,outcome,Rented forklift for module install,-3863.04,-4403.21
+18,income,Industry sponsorship Acme Cryogenics,-5865.76,-5697.87
+19,outcome,High-voltage power supplies,-4970.78,-5417.24
+20,income,Industry sponsorship Acme Cryogenics,-3759.77,-3505.76
+21,income,Industry sponsorship Acme Cryogenics,-4926.99,-4530.82
+22,outcome,Emergency pizza for detector commissioning,-4946.02,-4966.02
+23,outcome,Cherenkov radiator tiles,-3799.99,-4187.14
+24,outcome,High-voltage power supplies,-4403.21,-4946.02
+25,income,Industry sponsorship Acme Cryogenics,-5278.29,-4926.99
+26,outcome,Optical fiber spools,-4530.82,-4970.78
+27,income,Old photomultipliers sold on eBay,-5697.87,-5554.09
+28,outcome,FPGA readout boards,-4187.14,-4512.79
+29,income,Undergrad tuition for detector tour,-4038.31,-3759.77
+30,outcome,Scintillator panels,-5413.83,-5762.12

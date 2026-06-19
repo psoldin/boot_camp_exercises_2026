@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,income,Scrap copper from decommissioned magnet,5375.55,5547.46
+2,income,Patent royalties (calorimeter design),6368.98,6632.47
+3,outcome,Emergency pizza for detector commissioning,5547.46,5525.75
+4,outcome,Superconducting cable,5817.67,5566.42
+5,income,Undergrad tuition for detector tour,6186.81,6499.97
+6,income,Old photomultipliers sold on eBay,5644.0,5897.35
+7,outcome,Tungsten absorber plates,6249.97,5817.67
+8,income,BMBF funding installment,5875.43,6136.52
+9,outcome,Emergency pizza for detector commissioning,5667.94,5644.0
+10,income,ERC starting grant tranche,6136.52,6368.98
+11,income,Conference travel reimbursement,6632.47,6749.87
+12,outcome,Emergency pizza for detector commissioning,5897.35,5875.43
+13,income,Old photomultipliers sold on eBay,4915.1,5165.69
+14,outcome,Emergency pizza for detector commissioning,5677.31,5667.94
+15,outcome,Vacuum pump repair,4825.09,4576.59
+16,income,ERC starting grant tranche,5507.8,5677.31
+17,outcome,Rented forklift for module install,5525.75,5250.53
+18,outcome,Emergency pizza for detector commissioning,5938.76,5920.53
+19,outcome,Superconducting cable,5167.86,4825.09
+20,income,Old photomultipliers sold on eBay,4707.28,4915.1
+21,income,Industry sponsorship Acme Cryogenics,5165.69,5375.55
+22,income,Undergrad tuition for detector tour,5920.53,6186.81
+23,income,Old photomultipliers sold on eBay,5250.53,5507.8
+24,income,BMBF funding installment,6181.05,6470.19
+25,outcome,Emergency pizza for detector commissioning,6207.92,6181.05
+26,outcome,Optical fiber spools,6749.87,6207.92
+27,outcome,Liquid argon refill,6470.19,5938.76
+28,income,Undergrad tuition for detector tour,4558.63,4707.28
+29,outcome,Emergency pizza for detector commissioning,4576.59,4558.63
+30,outcome,Tungsten absorber plates,5566.42,5167.86

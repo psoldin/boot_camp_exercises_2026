@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,Lead bricks for shielding,6261.59,5991.82
+2,outcome,Tungsten absorber plates,6654.5,6234.07
+3,outcome,Emergency pizza for detector commissioning,6006.32,5990.96
+4,outcome,Photomultiplier tubes (bulk order),6234.07,6039.14
+5,outcome,High-voltage power supplies,7013.25,6654.5
+6,income,Industry sponsorship Acme Cryogenics,5990.96,6249.97
+7,outcome,Emergency pizza for detector commissioning,6977.67,6951.9
+8,outcome,Rented forklift for module install,6217.37,6027.44
+9,outcome,Emergency pizza for detector commissioning,5991.82,5975.42
+10,income,Old photomultipliers sold on eBay,6559.76,6660.33
+11,income,BMBF funding installment,6857.76,6977.67
+12,outcome,Magnet quench cleanup,6215.96,5800.68
+13,outcome,Emergency pizza for detector commissioning,6027.44,6006.32
+14,income,Won the institute bake sale,5977.86,6217.37
+15,income,Undergrad tuition for detector tour,5800.68,6018.95
+16,income,BMBF funding installment,5999.97,6232.29
+17,income,Won the institute bake sale,6039.14,6261.59
+18,outcome,Emergency pizza for detector commissioning,6001.97,5977.86
+19,income,Conference travel reimbursement,6005.99,6146.88
+20,outcome,Emergency pizza for detector commissioning,6603.35,6579.06
+21,income,Conference travel reimbursement,6384.82,6559.76
+22,income,Old photomultipliers sold on eBay,5975.42,6215.96
+23,income,Undergrad tuition for detector tour,6660.33,6857.76
+24,income,ERC starting grant tranche,6579.06,6828.2
+25,income,Old photomultipliers sold on eBay,6828.2,7013.25
+26,income,Old photomultipliers sold on eBay,6146.88,6389.57
+27,income,Undergrad tuition for detector tour,6232.29,6384.82
+28,outcome,Emergency pizza for detector commissioning,6018.95,6005.99
+29,outcome,Lead bricks for shielding,6951.9,6603.35
+30,outcome,Cryostat maintenance,6389.57,6001.97

@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,income,Undergrad tuition for detector tour,-2947.15,-2802.26
+2,outcome,Photomultiplier tubes (bulk order),-1077.11,-1509.49
+3,income,Old photomultipliers sold on eBay,-1509.49,-1227.33
+4,outcome,Rented forklift for module install,-1951.74,-2559.97
+5,income,Old photomultipliers sold on eBay,-3417.62,-3286.59
+6,outcome,Emergency pizza for detector commissioning,-1931.74,-1951.74
+7,income,Surplus liquid argon resold,-995.26,-691.45
+8,outcome,Cryostat maintenance,-3286.59,-3821.08
+9,outcome,High-voltage power supplies,-2559.97,-3201.13
+10,income,Old photomultipliers sold on eBay,-3405.0,-3113.94
+11,outcome,Superconducting cable,-3821.08,-4160.85
+12,income,CERN collaboration rebate,-1527.53,-1176.61
+13,outcome,FPGA readout boards,-1227.33,-1527.53
+14,income,Undergrad tuition for detector tour,-3479.08,-3118.86
+15,income,BMBF funding installment,-3993.59,-3799.99
+16,income,Scrap copper from decommissioned magnet,-4160.85,-3993.59
+17,outcome,PhD student stipend,-1675.43,-1931.74
+18,income,DFG grant disbursement,-1599.98,-1376.28
+19,outcome,PhD student stipend,-2918.22,-3248.88
+20,outcome,Magnet quench cleanup,-3113.94,-3479.08
+21,income,Won the institute bake sale,-3248.88,-2947.15
+22,income,Surplus liquid argon resold,-3691.16,-3405.0
+23,income,Won the institute bake sale,-1376.28,-1077.11
+24,outcome,High-voltage power supplies,-3190.61,-3691.16
+25,outcome,Scintillator panels,-1004.67,-1675.43
+26,outcome,Magnet quench cleanup,-3118.86,-3417.62
+27,outcome,Superconducting cable,-2802.26,-3190.61
+28,income,BMBF funding installment,-3201.13,-2918.22
+29,outcome,High-voltage power supplies,-691.45,-1004.67
+30,income,Patent royalties (calorimeter design),-1176.61,-995.26

@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,income,Scrap copper from decommissioned magnet,4840.79,4940.03
+2,income,DFG grant disbursement,5427.51,5588.84
+3,outcome,Vacuum pump repair,6113.07,5971.39
+4,outcome,DAQ server cluster,5610.19,5328.93
+5,outcome,High-voltage power supplies,5632.29,5427.51
+6,income,ERC starting grant tranche,5422.31,5632.29
+7,income,Undergrad tuition for detector tour,5548.23,5677.3
+8,outcome,Emergency pizza for detector commissioning,5918.93,5894.39
+9,outcome,Liquid helium delivery,5437.16,5308.36
+10,income,Old photomultipliers sold on eBay,5859.3,6113.07
+11,income,BMBF funding installment,5260.66,5437.16
+12,income,Won the institute bake sale,5677.3,5918.93
+13,outcome,Calibration laser system,5144.85,4853.74
+14,income,Conference travel reimbursement,5752.1,5859.3
+15,income,Scrap copper from decommissioned magnet,5344.87,5610.19
+16,income,DFG grant disbursement,5971.39,6190.85
+17,outcome,Tungsten absorber plates,5328.93,5085.68
+18,outcome,Emergency pizza for detector commissioning,4853.74,4840.79
+19,outcome,High-voltage power supplies,5894.39,5630.95
+20,outcome,Optical fiber spools,5336.52,5144.85
+21,income,CERN collaboration rebate,4960.05,5178.59
+22,outcome,Emergency pizza for detector commissioning,5774.62,5752.1
+23,outcome,Calibration laser system,5972.02,5673.13
+24,income,Patent royalties (calorimeter design),5085.68,5260.66
+25,outcome,Photomultiplier tubes (bulk order),5673.13,5336.52
+26,income,Industry sponsorship Acme Cryogenics,5308.36,5548.23
+27,income,BMBF funding installment,5178.59,5344.87
+28,income,Patent royalties (calorimeter design),5588.84,5774.62
+29,outcome,Cherenkov radiator tiles,5630.95,5422.31
+30,outcome,High-voltage power supplies,6190.85,5972.02

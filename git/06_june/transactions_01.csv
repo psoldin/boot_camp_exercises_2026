@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,Lead bricks for shielding,-6684.05,-7178.12
+2,income,Industry sponsorship Acme Cryogenics,-7172.98,-6852.75
+3,income,Scrap copper from decommissioned magnet,-6351.55,-6229.91
+4,outcome,Magnet quench cleanup,-7974.68,-8199.98
+5,income,Undergrad tuition for detector tour,-5317.35,-5096.87
+6,outcome,Cryostat maintenance,-7456.56,-7974.68
+7,income,Conference travel reimbursement,-7178.12,-7019.65
+8,income,Scrap copper from decommissioned magnet,-7027.31,-6756.26
+9,income,Surplus liquid argon resold,-5525.73,-5317.35
+10,outcome,Lead bricks for shielding,-6960.74,-7434.9
+11,outcome,Calibration laser system,-5320.75,-5729.66
+12,outcome,PhD student stipend,-6000.0,-6285.69
+13,income,Patent royalties (calorimeter design),-6038.8,-5853.86
+14,income,Scrap copper from decommissioned magnet,-7237.67,-7027.31
+15,outcome,Rented forklift for module install,-5952.8,-6351.55
+16,income,Undergrad tuition for detector tour,-6756.26,-6557.63
+17,income,Won the institute bake sale,-7434.9,-7152.98
+18,outcome,Optical fiber spools,-6229.91,-6668.1
+19,income,Industry sponsorship Acme Cryogenics,-7422.97,-7237.67
+20,outcome,Liquid helium delivery,-6826.73,-7456.56
+21,outcome,Magnet quench cleanup,-6557.63,-6826.73
+22,income,Industry sponsorship Acme Cryogenics,-5538.78,-5320.75
+23,outcome,Scintillator panels,-6668.1,-6960.74
+24,outcome,Replacement for dropped Dewar,-7019.65,-7422.97
+25,income,CERN collaboration rebate,-6285.69,-6038.8
+26,outcome,Emergency pizza for detector commissioning,-7152.98,-7172.98
+27,income,ERC starting grant tranche,-6852.75,-6684.05
+28,income,Old photomultipliers sold on eBay,-5853.86,-5525.73
+29,outcome,Clean room consumables,-5729.66,-5952.8
+30,outcome,Vacuum pump repair,-5096.87,-5538.78

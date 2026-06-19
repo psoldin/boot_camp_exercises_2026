@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,Emergency pizza for detector commissioning,6744.21,6728.47
+2,income,Old photomultipliers sold on eBay,6940.3,7233.44
+3,outcome,Magnet quench cleanup,7564.54,7044.1
+4,outcome,Emergency pizza for detector commissioning,7611.5,7589.48
+5,income,CERN collaboration rebate,7589.48,7739.36
+6,income,CERN collaboration rebate,6749.93,6871.86
+7,outcome,Replacement for dropped Dewar,7196.36,6744.21
+8,income,ERC starting grant tranche,7261.97,7571.83
+9,income,Won the institute bake sale,7739.36,8031.55
+10,income,DFG grant disbursement,7610.73,7769.93
+11,outcome,Emergency pizza for detector commissioning,7233.44,7214.81
+12,income,Patent royalties (calorimeter design),7018.59,7196.36
+13,income,Patent royalties (calorimeter design),7101.33,7261.97
+14,outcome,Cherenkov radiator tiles,7571.83,7332.12
+15,income,BMBF funding installment,7351.62,7610.73
+16,outcome,Emergency pizza for detector commissioning,7044.1,7018.59
+17,outcome,Emergency pizza for detector commissioning,7123.17,7101.33
+18,outcome,Replacement for dropped Dewar,8031.55,7621.67
+19,outcome,Scintillator panels,7621.67,7231.41
+20,income,BMBF funding installment,7214.81,7333.32
+21,income,Industry sponsorship Acme Cryogenics,7154.54,7453.04
+22,income,Undergrad tuition for detector tour,7231.41,7387.87
+23,income,Old photomultipliers sold on eBay,6871.86,7154.54
+24,outcome,Emergency pizza for detector commissioning,7387.87,7377.16
+25,outcome,Superconducting cable,7769.93,7564.54
+26,outcome,Cherenkov radiator tiles,7332.12,6940.3
+27,income,Industry sponsorship Acme Cryogenics,6728.47,6999.93
+28,outcome,Magnet quench cleanup,7453.04,7123.17
+29,outcome,Emergency pizza for detector commissioning,7377.16,7351.62
+30,income,Won the institute bake sale,7333.32,7611.5

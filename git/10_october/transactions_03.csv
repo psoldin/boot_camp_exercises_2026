@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,FPGA readout boards,7601.31,7308.07
+2,outcome,Emergency pizza for detector commissioning,7477.55,7459.14
+3,outcome,Emergency pizza for detector commissioning,7138.21,7115.67
+4,income,Conference travel reimbursement,7590.61,7757.11
+5,outcome,Vacuum pump repair,7445.38,7138.21
+6,outcome,Tungsten absorber plates,7339.44,7132.43
+7,income,Conference travel reimbursement,7312.82,7420.54
+8,outcome,Emergency pizza for detector commissioning,7588.23,7572.99
+9,outcome,Emergency pizza for detector commissioning,7297.64,7280.95
+10,income,Conference travel reimbursement,7420.54,7575.99
+11,outcome,Emergency pizza for detector commissioning,7344.88,7327.31
+12,outcome,DAQ server cluster,7757.11,7445.38
+13,income,Patent royalties (calorimeter design),7495.49,7626.62
+14,income,Old photomultipliers sold on eBay,7678.73,7868.89
+15,outcome,Emergency pizza for detector commissioning,7626.62,7601.31
+16,income,DFG grant disbursement,7308.07,7499.95
+17,income,ERC starting grant tranche,7327.31,7565.34
+18,income,BMBF funding installment,7132.43,7312.82
+19,outcome,Calibration laser system,7575.99,7344.88
+20,income,Industry sponsorship Acme Cryogenics,7115.67,7297.64
+21,income,BMBF funding installment,7565.57,7678.73
+22,outcome,Emergency pizza for detector commissioning,7459.14,7434.9
+23,income,Conference travel reimbursement,7280.95,7495.49
+24,outcome,Scintillator panels,7868.89,7588.23
+25,income,Surplus liquid argon resold,7249.94,7477.55
+26,income,BMBF funding installment,7402.89,7590.61
+27,income,Industry sponsorship Acme Cryogenics,7565.34,7764.61
+28,outcome,Superconducting cable,7572.99,7339.44
+29,income,CERN collaboration rebate,7434.9,7565.57
+30,outcome,Vacuum pump repair,7764.61,7402.89

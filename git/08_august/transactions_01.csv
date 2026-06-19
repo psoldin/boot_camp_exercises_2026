@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,income,Conference travel reimbursement,-9113.78,-8809.31
+2,income,Conference travel reimbursement,-9608.06,-9277.15
+3,income,Patent royalties (calorimeter design),-10686.12,-10373.23
+4,income,Industry sponsorship Acme Cryogenics,-10124.78,-9861.52
+5,income,Industry sponsorship Acme Cryogenics,-9887.85,-9608.06
+6,outcome,Calibration laser system,-8563.3,-9066.02
+7,outcome,Optical fiber spools,-8809.31,-9334.42
+8,outcome,Tungsten absorber plates,-9066.02,-9530.36
+9,income,Won the institute bake sale,-10244.84,-10124.78
+10,income,Old photomultipliers sold on eBay,-10399.99,-10244.84
+11,outcome,Emergency pizza for detector commissioning,-9968.97,-9988.97
+12,income,Conference travel reimbursement,-10266.28,-9968.97
+13,outcome,Liquid helium delivery,-11895.99,-12166.28
+14,outcome,Lead bricks for shielding,-9273.89,-9711.5
+15,outcome,Superconducting cable,-10163.57,-10711.92
+16,income,Old photomultipliers sold on eBay,-8764.98,-8563.3
+17,income,Old photomultipliers sold on eBay,-10223.43,-9887.85
+18,income,Patent royalties (calorimeter design),-10373.23,-10163.57
+19,outcome,Tungsten absorber plates,-9711.5,-10266.28
+20,outcome,Photomultiplier tubes (bulk order),-10228.43,-10686.12
+21,outcome,DAQ server cluster,-11543.11,-11895.99
+22,income,Scrap copper from decommissioned magnet,-9334.42,-9012.01
+23,outcome,Photomultiplier tubes (bulk order),-9861.52,-10223.43
+24,income,DFG grant disbursement,-9277.15,-9113.78
+25,outcome,Photomultiplier tubes (bulk order),-10711.92,-11174.92
+26,income,Industry sponsorship Acme Cryogenics,-9530.36,-9273.89
+27,outcome,Rented forklift for module install,-12166.28,-12600.0
+28,outcome,Cryostat maintenance,-9988.97,-10228.43
+29,income,BMBF funding installment,-9012.01,-8764.98
+30,outcome,High-voltage power supplies,-11174.92,-11543.11

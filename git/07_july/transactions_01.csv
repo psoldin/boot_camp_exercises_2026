@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,Scintillator panels,-9993.29,-10227.44
+2,income,BMBF funding installment,-9393.34,-9166.13
+3,outcome,Liquid helium delivery,-8413.21,-8912.67
+4,outcome,Cryostat maintenance,-10012.2,-10399.99
+5,outcome,PhD student stipend,-8595.94,-8825.32
+6,income,Won the institute bake sale,-8199.98,-8026.21
+7,outcome,Emergency pizza for detector commissioning,-9181.49,-9201.49
+8,income,BMBF funding installment,-10193.61,-10012.2
+9,outcome,Superconducting cable,-9166.13,-9403.03
+10,outcome,Tungsten absorber plates,-9248.41,-9726.08
+11,income,Industry sponsorship Acme Cryogenics,-9772.07,-9645.49
+12,income,Old photomultipliers sold on eBay,-9201.49,-9048.31
+13,outcome,Tungsten absorber plates,-7636.98,-8086.98
+14,outcome,Vacuum pump repair,-9931.73,-10193.61
+15,income,ERC starting grant tranche,-9982.79,-9772.07
+16,income,ERC starting grant tranche,-10141.39,-9993.29
+17,income,Surplus liquid argon resold,-8026.21,-7783.07
+18,outcome,Calibration laser system,-9048.31,-9393.34
+19,income,BMBF funding installment,-9726.08,-9528.9
+20,outcome,Cherenkov radiator tiles,-8912.67,-9181.49
+21,income,Scrap copper from decommissioned magnet,-8643.34,-8413.21
+22,income,DFG grant disbursement,-8579.37,-8364.7
+23,income,Conference travel reimbursement,-9403.03,-9248.41
+24,outcome,Superconducting cable,-9528.9,-10141.39
+25,outcome,Rented forklift for module install,-8364.7,-8643.34
+26,income,DFG grant disbursement,-8825.32,-8579.37
+27,outcome,Cryostat maintenance,-9645.49,-9931.73
+28,income,BMBF funding installment,-10227.44,-9982.79
+29,outcome,Lead bricks for shielding,-8086.98,-8595.94
+30,income,Conference travel reimbursement,-7783.07,-7636.98

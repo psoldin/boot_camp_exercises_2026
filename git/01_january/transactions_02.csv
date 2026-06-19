@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,income,Undergrad tuition for detector tour,4791.99,4970.74
+2,outcome,High-voltage power supplies,5468.07,5279.2
+3,income,CERN collaboration rebate,5081.6,5194.69
+4,outcome,Emergency pizza for detector commissioning,5081.65,5068.43
+5,outcome,Cryostat maintenance,5259.9,5046.87
+6,outcome,Replacement for dropped Dewar,5000.0,4791.99
+7,income,BMBF funding installment,5225.6,5468.07
+8,outcome,Magnet quench cleanup,5546.05,5257.73
+9,outcome,Calibration laser system,5015.33,4863.31
+10,income,ERC starting grant tranche,4832.08,5081.6
+11,income,Old photomultipliers sold on eBay,5039.82,5246.44
+12,outcome,Clean room consumables,5287.13,5039.82
+13,income,CERN collaboration rebate,5425.58,5546.05
+14,income,Industry sponsorship Acme Cryogenics,5322.67,5440.61
+15,outcome,Calibration laser system,5279.2,4980.04
+16,outcome,Lead bricks for shielding,5440.61,5122.06
+17,income,Conference travel reimbursement,5107.41,5259.9
+18,income,Patent royalties (calorimeter design),5455.86,5575.62
+19,outcome,Tungsten absorber plates,5364.95,5102.99
+20,outcome,Tungsten absorber plates,5575.62,5364.95
+21,outcome,Emergency pizza for detector commissioning,5257.73,5225.6
+22,income,Old photomultipliers sold on eBay,5046.87,5287.13
+23,income,Conference travel reimbursement,5102.99,5322.67
+24,income,BMBF funding installment,4863.31,5081.65
+25,income,BMBF funding installment,4723.42,5015.33
+26,outcome,Emergency pizza for detector commissioning,5122.06,5107.41
+27,income,Patent royalties (calorimeter design),5194.69,5455.86
+28,outcome,Clean room consumables,4970.74,4723.42
+29,income,BMBF funding installment,5246.44,5425.58
+30,outcome,Calibration laser system,5068.43,4832.08

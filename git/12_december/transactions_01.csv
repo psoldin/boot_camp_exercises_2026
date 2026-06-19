@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,income,Undergrad tuition for detector tour,-21773.25,-21503.56
+2,income,Scrap copper from decommissioned magnet,-18785.29,-18536.65
+3,outcome,Superconducting cable,-18418.5,-18814.72
+4,outcome,Liquid helium delivery,-19826.6,-20336.67
+5,outcome,Liquid argon refill,-18681.75,-18942.44
+6,income,CERN collaboration rebate,-19481.63,-19259.13
+7,income,Conference travel reimbursement,-18947.6,-18681.75
+8,income,DFG grant disbursement,-19460.05,-19332.81
+9,outcome,Cryostat maintenance,-19217.86,-19643.38
+10,outcome,Optical fiber spools,-20336.67,-20580.17
+11,income,Surplus liquid argon resold,-18814.72,-18565.04
+12,outcome,Replacement for dropped Dewar,-20911.49,-21138.16
+13,outcome,Cryostat maintenance,-21628.24,-21894.36
+14,outcome,Rented forklift for module install,-20415.16,-20911.49
+15,outcome,PhD student stipend,-21287.15,-21628.24
+16,outcome,Liquid argon refill,-18565.04,-18947.6
+17,income,Surplus liquid argon resold,-19332.81,-19217.86
+18,outcome,Photomultiplier tubes (bulk order),-19199.97,-19481.63
+19,income,Surplus liquid argon resold,-18536.65,-18418.5
+20,outcome,FPGA readout boards,-18942.44,-19460.05
+21,income,DFG grant disbursement,-21138.16,-21014.58
+22,income,Surplus liquid argon resold,-20580.17,-20415.16
+23,income,DFG grant disbursement,-19066.11,-18785.29
+24,outcome,Emergency pizza for detector commissioning,-21267.15,-21287.15
+25,outcome,Optical fiber spools,-21014.58,-21267.15
+26,income,Scrap copper from decommissioned magnet,-19958.59,-19826.6
+27,income,CERN collaboration rebate,-21894.36,-21773.25
+28,outcome,Vacuum pump repair,-19643.38,-19958.59
+29,income,Industry sponsorship Acme Cryogenics,-19259.13,-19066.11
+30,income,Industry sponsorship Acme Cryogenics,-21503.56,-21399.96

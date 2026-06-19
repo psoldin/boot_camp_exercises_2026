@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,FPGA readout boards,5057.74,4676.61
+2,income,DFG grant disbursement,4750.82,5081.77
+3,income,Undergrad tuition for detector tour,5288.91,5516.32
+4,outcome,Emergency pizza for detector commissioning,5140.27,5123.21
+5,outcome,Emergency pizza for detector commissioning,4581.05,4559.99
+6,outcome,Liquid argon refill,5548.44,5237.3
+7,outcome,Liquid helium delivery,4559.99,4339.49
+8,outcome,Tungsten absorber plates,6066.66,5548.44
+9,income,Scrap copper from decommissioned magnet,4896.63,5168.14
+10,outcome,Emergency pizza for detector commissioning,4523.97,4502.2
+11,outcome,Emergency pizza for detector commissioning,4456.04,4428.9
+12,income,Surplus liquid argon resold,5516.32,5788.3
+13,income,DFG grant disbursement,4466.04,4771.28
+14,outcome,Optical fiber spools,5249.98,4907.99
+15,outcome,Emergency pizza for detector commissioning,4907.99,4896.63
+16,income,DFG grant disbursement,5788.3,5943.02
+17,income,Industry sponsorship Acme Cryogenics,4339.49,4523.97
+18,income,Industry sponsorship Acme Cryogenics,4771.28,4934.01
+19,income,CERN collaboration rebate,5123.21,5338.11
+20,income,BMBF funding installment,4428.9,4581.05
+21,income,Won the institute bake sale,5237.3,5499.98
+22,outcome,Emergency pizza for detector commissioning,5168.14,5140.27
+23,income,Won the institute bake sale,4502.2,4750.82
+24,income,Scrap copper from decommissioned magnet,5081.77,5288.91
+25,outcome,Emergency pizza for detector commissioning,6080.39,6066.66
+26,outcome,Vacuum pump repair,5338.11,5057.74
+27,income,Conference travel reimbursement,4257.08,4466.04
+28,outcome,Cherenkov radiator tiles,4934.01,4456.04
+29,outcome,Liquid argon refill,4676.61,4257.08
+30,income,Patent royalties (calorimeter design),5943.02,6080.39

@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,income,Won the institute bake sale,5566.9,5770.37
+2,outcome,Vacuum pump repair,5543.08,5134.43
+3,income,Industry sponsorship Acme Cryogenics,5647.25,5769.0
+4,outcome,Rented forklift for module install,6510.21,6239.54
+5,outcome,Emergency pizza for detector commissioning,5575.23,5558.68
+6,income,Surplus liquid argon resold,5123.03,5355.65
+7,income,Scrap copper from decommissioned magnet,5314.95,5591.57
+8,outcome,DAQ server cluster,5766.93,5543.08
+9,outcome,Emergency pizza for detector commissioning,5591.57,5566.9
+10,income,Old photomultipliers sold on eBay,6239.54,6401.35
+11,income,Patent royalties (calorimeter design),6270.8,6437.24
+12,income,Industry sponsorship Acme Cryogenics,5054.61,5314.95
+13,outcome,Optical fiber spools,5890.26,5497.61
+14,outcome,Photomultiplier tubes (bulk order),5497.61,5264.3
+15,outcome,Tungsten absorber plates,5134.43,4880.02
+16,income,ERC starting grant tranche,6437.24,6733.1
+17,outcome,Magnet quench cleanup,5361.79,5123.03
+18,income,Conference travel reimbursement,5967.84,6147.21
+19,outcome,Optical fiber spools,5558.68,5361.79
+20,outcome,Calibration laser system,6063.55,5766.93
+21,outcome,High-voltage power supplies,6733.1,6510.21
+22,income,CERN collaboration rebate,5355.65,5647.25
+23,income,BMBF funding installment,5264.3,5575.23
+24,income,ERC starting grant tranche,5769.0,6063.55
+25,outcome,PhD student stipend,6401.35,6108.25
+26,outcome,Emergency pizza for detector commissioning,6147.21,6128.42
+27,income,Undergrad tuition for detector tour,4900.05,5054.61
+28,income,Conference travel reimbursement,5770.37,5967.84
+29,income,BMBF funding installment,6128.42,6270.8
+30,outcome,Rented forklift for module install,6108.25,5890.26

@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,Emergency pizza for detector commissioning,7924.21,7910.14
+2,outcome,Emergency pizza for detector commissioning,7778.42,7749.96
+3,outcome,Optical fiber spools,7423.19,7245.32
+4,income,ERC starting grant tranche,7870.1,8050.43
+5,outcome,Emergency pizza for detector commissioning,7967.42,7956.27
+6,income,Scrap copper from decommissioned magnet,7789.44,7979.56
+7,outcome,Photomultiplier tubes (bulk order),7677.48,7423.19
+8,income,ERC starting grant tranche,7761.3,7892.85
+9,income,Old photomultipliers sold on eBay,7582.88,7761.3
+10,outcome,Magnet quench cleanup,7824.61,7641.9
+11,income,Conference travel reimbursement,7735.96,7829.6
+12,outcome,Emergency pizza for detector commissioning,7596.0,7577.52
+13,income,Undergrad tuition for detector tour,7647.4,7824.61
+14,income,Industry sponsorship Acme Cryogenics,7419.01,7582.88
+15,outcome,Lead bricks for shielding,8137.3,7789.44
+16,income,DFG grant disbursement,7641.9,7870.1
+17,income,Patent royalties (calorimeter design),7958.22,8137.3
+18,income,CERN collaboration rebate,7829.6,7981.86
+19,outcome,High-voltage power supplies,8008.64,7596.0
+20,outcome,Emergency pizza for detector commissioning,7981.86,7958.22
+21,outcome,Tungsten absorber plates,7634.66,7419.01
+22,outcome,Emergency pizza for detector commissioning,7979.56,7967.42
+23,outcome,Lead bricks for shielding,8050.43,7735.96
+24,income,Industry sponsorship Acme Cryogenics,7493.41,7647.4
+25,income,Conference travel reimbursement,7245.32,7493.41
+26,income,DFG grant disbursement,7892.85,8008.64
+27,income,CERN collaboration rebate,7577.52,7778.42
+28,income,ERC starting grant tranche,7499.95,7677.48
+29,outcome,Emergency pizza for detector commissioning,7956.27,7924.21
+30,outcome,Tungsten absorber plates,7910.14,7634.66

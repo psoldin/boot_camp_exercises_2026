@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,Emergency pizza for detector commissioning,6999.93,6977.08
+2,outcome,Emergency pizza for detector commissioning,7306.25,7280.53
+3,outcome,Emergency pizza for detector commissioning,7503.39,7489.14
+4,outcome,Emergency pizza for detector commissioning,7194.32,7180.45
+5,outcome,Scintillator panels,7671.33,7363.03
+6,income,Scrap copper from decommissioned magnet,6062.13,6216.73
+7,income,Conference travel reimbursement,7651.63,7875.43
+8,income,Patent royalties (calorimeter design),7387.39,7543.77
+9,income,ERC starting grant tranche,6516.34,6758.27
+10,income,DFG grant disbursement,7363.03,7528.07
+11,outcome,Replacement for dropped Dewar,7386.41,7195.26
+12,income,DFG grant disbursement,6907.38,7194.32
+13,income,CERN collaboration rebate,6216.73,6380.02
+14,income,Won the institute bake sale,7163.29,7387.39
+15,income,Industry sponsorship Acme Cryogenics,6742.04,6907.38
+16,income,Patent royalties (calorimeter design),7280.53,7503.39
+17,outcome,Liquid argon refill,7875.43,7386.41
+18,outcome,Emergency pizza for detector commissioning,6456.41,6441.3
+19,outcome,Emergency pizza for detector commissioning,6758.27,6742.04
+20,outcome,Emergency pizza for detector commissioning,7195.26,7163.29
+21,income,Won the institute bake sale,6380.02,6516.34
+22,outcome,Cherenkov radiator tiles,7420.08,7088.6
+23,outcome,Clean room consumables,6441.3,6062.13
+24,income,Won the institute bake sale,7180.45,7420.08
+25,income,ERC starting grant tranche,7489.14,7651.63
+26,outcome,High-voltage power supplies,7543.77,7249.94
+27,outcome,Cryostat maintenance,7528.07,7306.25
+28,income,Industry sponsorship Acme Cryogenics,7376.96,7671.33
+29,outcome,Calibration laser system,6977.08,6456.41
+30,income,Industry sponsorship Acme Cryogenics,7088.6,7376.96

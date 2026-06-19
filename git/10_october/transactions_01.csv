@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,Scintillator panels,-15075.99,-15567.64
+2,outcome,Tungsten absorber plates,-16019.03,-16493.92
+3,outcome,Lead bricks for shielding,-16042.3,-16526.33
+4,income,Conference travel reimbursement,-15302.45,-15075.99
+5,income,CERN collaboration rebate,-15912.84,-15662.1
+6,income,BMBF funding installment,-16400.46,-16099.44
+7,income,DFG grant disbursement,-16228.94,-15912.84
+8,outcome,Magnet quench cleanup,-15468.89,-16021.18
+9,income,Won the institute bake sale,-15662.1,-15468.89
+10,income,ERC starting grant tranche,-15921.61,-15710.56
+11,income,Surplus liquid argon resold,-14799.98,-14487.43
+12,outcome,Cherenkov radiator tiles,-15567.64,-16019.03
+13,income,Conference travel reimbursement,-16726.62,-16400.46
+14,income,Patent royalties (calorimeter design),-16876.11,-16726.62
+15,outcome,DAQ server cluster,-16510.97,-16876.11
+16,income,ERC starting grant tranche,-15710.56,-15404.13
+17,income,DFG grant disbursement,-16705.92,-16510.97
+18,outcome,Optical fiber spools,-15636.07,-16042.3
+19,outcome,Tungsten absorber plates,-15404.13,-15636.07
+20,income,DFG grant disbursement,-17040.24,-16705.92
+21,outcome,Rented forklift for module install,-14507.43,-15017.85
+22,outcome,Emergency pizza for detector commissioning,-14487.43,-14507.43
+23,income,BMBF funding installment,-16099.44,-15921.61
+24,outcome,FPGA readout boards,-15635.38,-16115.4
+25,income,CERN collaboration rebate,-16526.33,-16228.94
+26,outcome,Clean room consumables,-16493.92,-17040.24
+27,outcome,Vacuum pump repair,-15017.85,-15302.45
+28,outcome,Optical fiber spools,-16115.4,-16471.59
+29,outcome,Tungsten absorber plates,-16471.59,-16999.98
+30,income,Won the institute bake sale,-16021.18,-15635.38

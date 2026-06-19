@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,Calibration laser system,6594.67,6240.32
+2,outcome,Tungsten absorber plates,8256.49,8016.18
+3,outcome,DAQ server cluster,7264.0,6661.43
+4,income,Undergrad tuition for detector tour,7749.96,8023.43
+5,outcome,Emergency pizza for detector commissioning,8016.18,8004.47
+6,income,Old photomultipliers sold on eBay,7627.62,7795.72
+7,outcome,Emergency pizza for detector commissioning,6622.62,6596.95
+8,outcome,Tungsten absorber plates,8254.09,7726.15
+9,income,DFG grant disbursement,6358.82,6580.03
+10,income,Surplus liquid argon resold,8023.43,8256.49
+11,income,DFG grant disbursement,6912.86,7114.55
+12,outcome,Emergency pizza for detector commissioning,6643.83,6622.62
+13,income,Patent royalties (calorimeter design),6100.25,6358.82
+14,income,Industry sponsorship Acme Cryogenics,7795.72,7999.92
+15,income,Undergrad tuition for detector tour,6639.91,6923.16
+16,outcome,Emergency pizza for detector commissioning,6615.65,6594.67
+17,outcome,PhD student stipend,6923.16,6591.86
+18,income,ERC starting grant tranche,6483.08,6632.55
+19,outcome,Emergency pizza for detector commissioning,6661.43,6643.83
+20,outcome,Emergency pizza for detector commissioning,7653.56,7627.62
+21,outcome,Lead bricks for shielding,7726.15,7264.0
+22,income,Surplus liquid argon resold,6240.32,6639.91
+23,income,Conference travel reimbursement,7452.29,7653.56
+24,income,Scrap copper from decommissioned magnet,6591.86,6912.86
+25,income,CERN collaboration rebate,7114.55,7452.29
+26,income,Industry sponsorship Acme Cryogenics,6217.88,6483.08
+27,outcome,Clean room consumables,6580.03,6217.88
+28,outcome,Emergency pizza for detector commissioning,6632.55,6615.65
+29,outcome,Cherenkov radiator tiles,6596.95,6100.25
+30,income,Undergrad tuition for detector tour,8004.47,8254.09

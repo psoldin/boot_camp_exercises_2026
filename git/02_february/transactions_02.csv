@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,Rented forklift for module install,5105.5,4875.5
+2,income,Won the institute bake sale,5064.71,5249.03
+3,outcome,Emergency pizza for detector commissioning,4674.11,4651.62
+4,outcome,Photomultiplier tubes (bulk order),5018.89,4855.57
+5,income,Won the institute bake sale,4715.21,4904.33
+6,income,Conference travel reimbursement,5108.01,5249.84
+7,income,DFG grant disbursement,4647.54,4860.64
+8,outcome,DAQ server cluster,4923.6,4674.11
+9,income,Undergrad tuition for detector tour,4679.55,4923.6
+10,income,Conference travel reimbursement,4891.34,5018.89
+11,outcome,Photomultiplier tubes (bulk order),4651.62,4504.65
+12,income,Old photomultipliers sold on eBay,4386.82,4647.54
+13,income,BMBF funding installment,5005.35,5105.5
+14,income,CERN collaboration rebate,4959.11,5064.71
+15,outcome,Emergency pizza for detector commissioning,4980.04,4959.11
+16,outcome,Liquid helium delivery,4599.37,4361.23
+17,outcome,High-voltage power supplies,4981.04,4715.21
+18,outcome,DAQ server cluster,4504.65,4262.54
+19,income,Undergrad tuition for detector tour,4904.33,5108.01
+20,income,Surplus liquid argon resold,4855.57,4960.05
+21,outcome,Photomultiplier tubes (bulk order),5249.84,5005.35
+22,income,CERN collaboration rebate,4262.54,4403.41
+23,outcome,Rented forklift for module install,4860.64,4599.37
+24,income,Scrap copper from decommissioned magnet,4874.44,5117.69
+25,income,ERC starting grant tranche,4624.89,4874.44
+26,outcome,Emergency pizza for detector commissioning,4403.41,4386.82
+27,outcome,Rented forklift for module install,5117.69,4891.34
+28,outcome,FPGA readout boards,5249.03,4981.04
+29,income,Surplus liquid argon resold,4361.23,4624.89
+30,outcome,Cryostat maintenance,4875.5,4679.55

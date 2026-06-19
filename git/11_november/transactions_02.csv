@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,income,Scrap copper from decommissioned magnet,4495.15,4780.05
+2,outcome,Liquid helium delivery,5012.9,4636.15
+3,outcome,Optical fiber spools,5051.7,4621.34
+4,outcome,Calibration laser system,5623.86,5329.62
+5,outcome,Cryostat maintenance,5636.02,5413.57
+6,outcome,Scintillator panels,5520.61,5163.72
+7,outcome,Clean room consumables,5111.6,4891.57
+8,outcome,Emergency pizza for detector commissioning,4816.71,4795.76
+9,income,Won the institute bake sale,5163.72,5359.07
+10,income,Patent royalties (calorimeter design),5622.95,5820.97
+11,outcome,Emergency pizza for detector commissioning,4839.23,4816.71
+12,income,Industry sponsorship Acme Cryogenics,4849.73,5059.93
+13,outcome,Clean room consumables,5820.97,5520.61
+14,income,Surplus liquid argon resold,5047.33,5406.0
+15,income,CERN collaboration rebate,4928.33,5111.6
+16,income,DFG grant disbursement,5059.93,5231.04
+17,income,CERN collaboration rebate,4621.34,4849.73
+18,income,Scrap copper from decommissioned magnet,4795.76,5055.06
+19,income,Conference travel reimbursement,5055.06,5431.04
+20,income,BMBF funding installment,5231.04,5623.86
+21,outcome,Emergency pizza for detector commissioning,5029.42,5012.9
+22,outcome,Cherenkov radiator tiles,5406.0,5029.42
+23,income,DFG grant disbursement,5413.57,5622.95
+24,outcome,Tungsten absorber plates,4891.57,4495.15
+25,income,Won the institute bake sale,4800.03,5051.66
+26,outcome,Clean room consumables,5431.04,5051.7
+27,outcome,Lead bricks for shielding,5051.66,4839.23
+28,income,BMBF funding installment,4636.15,4928.33
+29,income,DFG grant disbursement,5329.62,5636.02
+30,outcome,Superconducting cable,5359.07,5047.33

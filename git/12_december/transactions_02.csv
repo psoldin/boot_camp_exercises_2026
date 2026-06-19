@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,Emergency pizza for detector commissioning,6281.33,6260.28
+2,outcome,Photomultiplier tubes (bulk order),6368.59,6180.16
+3,outcome,Calibration laser system,5420.34,5071.18
+4,income,Old photomultipliers sold on eBay,6254.8,6507.27
+5,outcome,Magnet quench cleanup,6492.67,6281.33
+6,outcome,High-voltage power supplies,5823.52,5644.42
+7,outcome,Cryostat maintenance,5331.74,4888.01
+8,outcome,Optical fiber spools,5071.18,4903.02
+9,outcome,Photomultiplier tubes (bulk order),5181.42,4760.04
+10,income,Conference travel reimbursement,6139.91,6254.8
+11,income,Surplus liquid argon resold,5042.99,5181.42
+12,income,Patent royalties (calorimeter design),5556.97,5823.52
+13,income,Old photomultipliers sold on eBay,5644.42,5914.39
+14,outcome,PhD student stipend,6080.85,5615.83
+15,income,CERN collaboration rebate,6391.47,6689.5
+16,income,BMBF funding installment,4903.02,5054.29
+17,income,CERN collaboration rebate,5311.4,5556.97
+18,income,Scrap copper from decommissioned magnet,4888.01,5042.99
+19,income,Industry sponsorship Acme Cryogenics,5914.39,6139.91
+20,income,Conference travel reimbursement,6260.28,6368.59
+21,income,Industry sponsorship Acme Cryogenics,5009.98,5311.4
+22,outcome,DAQ server cluster,6278.84,6080.85
+23,outcome,Emergency pizza for detector commissioning,6507.27,6492.67
+24,income,CERN collaboration rebate,4780.05,5009.98
+25,outcome,Superconducting cable,5591.48,5420.34
+26,outcome,Emergency pizza for detector commissioning,5615.83,5591.48
+27,outcome,Photomultiplier tubes (bulk order),6485.73,6278.84
+28,income,Old photomultipliers sold on eBay,6180.16,6391.47
+29,income,DFG grant disbursement,5054.29,5331.74
+30,outcome,Magnet quench cleanup,6689.5,6485.73

@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,income,Surplus liquid argon resold,4245.57,4408.59
+2,outcome,Replacement for dropped Dewar,4621.87,4421.59
+3,outcome,Vacuum pump repair,4612.56,4352.6
+4,outcome,Emergency pizza for detector commissioning,4637.77,4618.52
+5,income,ERC starting grant tranche,4005.29,4245.57
+6,income,Won the institute bake sale,4568.84,4677.08
+7,outcome,Rented forklift for module install,4855.33,4612.56
+8,outcome,Photomultiplier tubes (bulk order),4253.55,4101.55
+9,outcome,Calibration laser system,4493.4,4306.61
+10,income,Industry sponsorship Acme Cryogenics,4122.13,4253.55
+11,income,Old photomultipliers sold on eBay,4408.59,4606.33
+12,income,CERN collaboration rebate,3886.63,3994.63
+13,income,Undergrad tuition for detector tour,4618.52,4723.45
+14,outcome,Rented forklift for module install,4717.95,4434.81
+15,income,Scrap copper from decommissioned magnet,4723.45,4860.01
+16,outcome,Optical fiber spools,4434.81,4171.22
+17,income,ERC starting grant tranche,4470.16,4717.95
+18,income,Old photomultipliers sold on eBay,4677.08,4826.25
+19,outcome,Optical fiber spools,4101.55,3886.63
+20,outcome,Emergency pizza for detector commissioning,4138.19,4122.13
+21,income,Patent royalties (calorimeter design),4421.59,4637.77
+22,income,BMBF funding installment,4352.6,4470.16
+23,income,CERN collaboration rebate,3947.05,4138.19
+24,outcome,Calibration laser system,4826.25,4621.87
+25,outcome,Tungsten absorber plates,4606.33,4493.4
+26,income,Industry sponsorship Acme Cryogenics,4306.61,4568.84
+27,outcome,Magnet quench cleanup,3994.63,3726.19
+28,income,DFG grant disbursement,3726.19,4005.29
+29,outcome,Magnet quench cleanup,4171.22,3947.05
+30,outcome,Emergency pizza for detector commissioning,4880.02,4855.33

@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,Emergency pizza for detector commissioning,6483.03,6468.54
+2,outcome,Emergency pizza for detector commissioning,6903.52,6875.32
+3,income,Undergrad tuition for detector tour,6567.86,6749.93
+4,income,BMBF funding installment,6588.95,6806.46
+5,outcome,Scintillator panels,6532.03,6187.31
+6,outcome,Emergency pizza for detector commissioning,6659.53,6634.07
+7,outcome,Calibration laser system,7045.83,6756.52
+8,income,Undergrad tuition for detector tour,6313.21,6566.1
+9,income,Conference travel reimbursement,6271.33,6532.03
+10,outcome,Liquid helium delivery,6756.52,6393.07
+11,income,DFG grant disbursement,6370.48,6608.55
+12,income,CERN collaboration rebate,6881.99,7050.35
+13,income,Patent royalties (calorimeter design),6360.06,6632.87
+14,income,DFG grant disbursement,6783.45,6997.06
+15,outcome,Superconducting cable,7050.35,6659.53
+16,outcome,FPGA readout boards,6806.46,6271.33
+17,outcome,Emergency pizza for detector commissioning,6393.07,6370.48
+18,income,DFG grant disbursement,6121.69,6360.06
+19,outcome,Emergency pizza for detector commissioning,6608.55,6588.95
+20,outcome,High-voltage power supplies,6448.9,6121.69
+21,outcome,Emergency pizza for detector commissioning,6577.89,6567.86
+22,outcome,Liquid helium delivery,6997.06,6577.89
+23,income,Industry sponsorship Acme Cryogenics,6193.68,6483.03
+24,income,Undergrad tuition for detector tour,6875.32,7045.83
+25,income,CERN collaboration rebate,6566.1,6783.45
+26,outcome,Emergency pizza for detector commissioning,6468.54,6448.9
+27,income,Conference travel reimbursement,6634.07,6903.52
+28,income,Industry sponsorship Acme Cryogenics,6632.87,6881.99
+29,outcome,Superconducting cable,6499.97,6193.68
+30,income,Won the institute bake sale,6187.31,6313.21

@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,Cherenkov radiator tiles,-12658.68,-13043.71
+2,outcome,Lead bricks for shielding,-13286.57,-13510.38
+3,income,Surplus liquid argon resold,-13292.43,-12971.99
+4,income,BMBF funding installment,-12601.08,-12314.81
+5,outcome,Tungsten absorber plates,-11833.11,-12258.22
+6,income,Old photomultipliers sold on eBay,-13482.88,-13286.57
+7,income,Won the institute bake sale,-12999.16,-12719.69
+8,outcome,Calibration laser system,-13425.15,-13851.65
+9,income,CERN collaboration rebate,-12719.69,-12601.08
+10,outcome,Photomultiplier tubes (bulk order),-12644.99,-12884.88
+11,income,Surplus liquid argon resold,-12306.77,-12175.33
+12,income,ERC starting grant tranche,-13336.65,-13138.92
+13,income,Surplus liquid argon resold,-13138.92,-12999.16
+14,outcome,Cherenkov radiator tiles,-12175.33,-12624.99
+15,outcome,Magnet quench cleanup,-14302.81,-14799.98
+16,income,Conference travel reimbursement,-12258.22,-11983.88
+17,income,Old photomultipliers sold on eBay,-12600.0,-12306.77
+18,outcome,Emergency pizza for detector commissioning,-12624.99,-12644.99
+19,outcome,Liquid argon refill,-12884.88,-13163.69
+20,income,Surplus liquid argon resold,-12971.99,-12859.97
+21,outcome,Magnet quench cleanup,-11983.88,-12440.41
+22,outcome,Lead bricks for shielding,-13851.65,-14302.81
+23,income,Industry sponsorship Acme Cryogenics,-12928.61,-12658.68
+24,outcome,Magnet quench cleanup,-13043.71,-13425.15
+25,outcome,Clean room consumables,-12859.97,-13336.65
+26,outcome,Replacement for dropped Dewar,-12440.41,-12928.61
+27,income,CERN collaboration rebate,-12314.81,-12155.5
+28,income,Industry sponsorship Acme Cryogenics,-13510.38,-13292.43
+29,income,BMBF funding installment,-12155.5,-11833.11
+30,outcome,Lead bricks for shielding,-13163.69,-13482.88

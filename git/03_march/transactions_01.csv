@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,income,BMBF funding installment,-1240.64,-1121.18
+2,outcome,Optical fiber spools,-45.67,-306.91
+3,outcome,Calibration laser system,319.25,89.5
+4,outcome,Calibration laser system,-930.43,-1259.23
+5,income,CERN collaboration rebate,-1279.23,-1066.86
+6,income,Old photomultipliers sold on eBay,599.99,775.68
+7,income,ERC starting grant tranche,-1481.24,-1308.18
+8,outcome,Cryostat maintenance,-1308.18,-1753.66
+9,income,Conference travel reimbursement,414.13,586.7
+10,income,Patent royalties (calorimeter design),-1440.12,-1240.64
+11,outcome,Emergency pizza for detector commissioning,-1259.23,-1279.23
+12,income,Undergrad tuition for detector tour,-1742.7,-1554.77
+13,outcome,Lead bricks for shielding,-1066.86,-1481.24
+14,outcome,Rented forklift for module install,-741.03,-951.8
+15,income,ERC starting grant tranche,-263.23,-45.67
+16,outcome,Scintillator panels,-306.91,-741.03
+17,income,Patent royalties (calorimeter design),-810.12,-660.67
+18,income,Surplus liquid argon resold,-1753.66,-1599.98
+19,income,ERC starting grant tranche,-1436.46,-1266.77
+20,outcome,Liquid helium delivery,-660.67,-994.78
+21,outcome,High-voltage power supplies,586.7,159.22
+22,income,Won the institute bake sale,-951.8,-810.12
+23,outcome,FPGA readout boards,-1266.77,-1742.7
+24,outcome,Lead bricks for shielding,775.68,414.13
+25,outcome,Vacuum pump repair,-994.78,-1234.53
+26,income,BMBF funding installment,-1554.77,-1440.12
+27,income,CERN collaboration rebate,159.22,319.25
+28,income,CERN collaboration rebate,-1121.18,-930.43
+29,outcome,Vacuum pump repair,89.5,-263.23
+30,outcome,Cryostat maintenance,-1234.53,-1436.46

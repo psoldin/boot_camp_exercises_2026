@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,Emergency pizza for detector commissioning,4599.57,4574.78
+2,outcome,Emergency pizza for detector commissioning,4179.88,4167.73
+3,outcome,Tungsten absorber plates,4114.01,3768.8
+4,income,Industry sponsorship Acme Cryogenics,3894.87,4055.71
+5,income,ERC starting grant tranche,4267.19,4429.61
+6,income,Undergrad tuition for detector tour,4762.52,4905.88
+7,outcome,Rented forklift for module install,4055.71,3762.94
+8,outcome,Photomultiplier tubes (bulk order),4480.85,4179.88
+9,income,Scrap copper from decommissioned magnet,4338.45,4599.57
+10,income,CERN collaboration rebate,4486.71,4762.52
+11,outcome,Emergency pizza for detector commissioning,4920.04,4896.98
+12,outcome,DAQ server cluster,4732.2,4568.83
+13,income,Old photomultipliers sold on eBay,3929.8,4244.39
+14,income,Conference travel reimbursement,4244.89,4486.71
+15,outcome,Scintillator panels,4666.6,4244.89
+16,outcome,Vacuum pump repair,4426.71,4169.7
+17,income,BMBF funding installment,3949.87,4338.45
+18,outcome,Vacuum pump repair,4905.88,4585.01
+19,income,Undergrad tuition for detector tour,3768.8,3929.8
+20,outcome,Magnet quench cleanup,5087.44,4900.05
+21,outcome,Liquid argon refill,4896.98,4480.85
+22,income,Scrap copper from decommissioned magnet,4574.78,4732.2
+23,outcome,Clean room consumables,4244.39,3949.87
+24,outcome,Tungsten absorber plates,4568.83,4267.19
+25,income,Surplus liquid argon resold,4429.61,4666.6
+26,outcome,FPGA readout boards,4169.7,3894.87
+27,income,Surplus liquid argon resold,4585.01,4873.23
+28,income,Patent royalties (calorimeter design),3762.94,4114.01
+29,income,Conference travel reimbursement,4873.23,5087.44
+30,income,Surplus liquid argon resold,4167.73,4426.71

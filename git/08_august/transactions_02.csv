@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,income,Scrap copper from decommissioned magnet,4860.01,5227.39
+2,outcome,Tungsten absorber plates,4767.67,4403.35
+3,outcome,Liquid helium delivery,4308.56,4130.47
+4,income,Surplus liquid argon resold,3980.09,4308.56
+5,income,Undergrad tuition for detector tour,5481.2,5709.24
+6,outcome,Optical fiber spools,4606.94,4412.17
+7,outcome,Rented forklift for module install,5159.52,4879.47
+8,income,Industry sponsorship Acme Cryogenics,4879.47,5056.09
+9,income,Undergrad tuition for detector tour,4665.37,4920.68
+10,outcome,Optical fiber spools,4656.49,4409.48
+11,income,Industry sponsorship Acme Cryogenics,4130.47,4566.12
+12,outcome,Magnet quench cleanup,6000.1,5622.57
+13,income,ERC starting grant tranche,4920.68,5153.76
+14,income,ERC starting grant tranche,4471.48,4656.49
+15,income,Industry sponsorship Acme Cryogenics,5036.06,5269.78
+16,outcome,Cryostat maintenance,5056.09,4724.16
+17,outcome,Emergency pizza for detector commissioning,4684.64,4665.37
+18,outcome,Replacement for dropped Dewar,5153.76,4840.02
+19,outcome,High-voltage power supplies,5227.39,4767.67
+20,income,Old photomultipliers sold on eBay,5269.78,5521.93
+21,income,Industry sponsorship Acme Cryogenics,4566.12,4831.4
+22,income,ERC starting grant tranche,5709.24,6000.1
+23,income,Old photomultipliers sold on eBay,4409.48,4606.94
+24,outcome,Rented forklift for module install,4724.16,4471.48
+25,outcome,Emergency pizza for detector commissioning,5495.87,5481.2
+26,outcome,Tungsten absorber plates,4403.35,3980.09
+27,income,DFG grant disbursement,4412.17,4684.64
+28,outcome,Magnet quench cleanup,5622.57,5159.52
+29,income,CERN collaboration rebate,4831.4,5036.06
+30,outcome,Emergency pizza for detector commissioning,5521.93,5495.87

@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,income,Scrap copper from decommissioned magnet,4800.15,4987.14
+2,income,DFG grant disbursement,4136.92,4291.69
+3,outcome,Photomultiplier tubes (bulk order),4297.96,4110.71
+4,income,Surplus liquid argon resold,3716.36,3863.87
+5,outcome,Liquid helium delivery,4084.32,3685.25
+6,income,BMBF funding installment,4576.79,4823.99
+7,outcome,Liquid argon refill,4282.87,4136.92
+8,outcome,Lead bricks for shielding,4291.69,4070.73
+9,outcome,Rented forklift for module install,4778.7,4459.41
+10,outcome,FPGA readout boards,4060.95,3716.36
+11,outcome,Liquid argon refill,4617.71,4254.09
+12,outcome,Magnet quench cleanup,4820.03,4477.34
+13,outcome,Cryostat maintenance,4459.41,4100.2
+14,outcome,Liquid argon refill,4986.89,4576.79
+15,income,Scrap copper from decommissioned magnet,4766.28,4986.89
+16,income,Conference travel reimbursement,4254.09,4621.4
+17,outcome,Liquid helium delivery,4987.14,4800.03
+18,income,BMBF funding installment,3685.25,3955.17
+19,outcome,Emergency pizza for detector commissioning,4823.99,4800.15
+20,income,Undergrad tuition for detector tour,3863.87,4048.42
+21,income,DFG grant disbursement,4299.69,4617.71
+22,income,DFG grant disbursement,4746.67,5101.26
+23,income,CERN collaboration rebate,4100.2,4282.87
+24,income,ERC starting grant tranche,4621.4,4746.67
+25,outcome,Cryostat maintenance,5101.26,4766.28
+26,outcome,Emergency pizza for detector commissioning,4110.71,4084.32
+27,income,ERC starting grant tranche,3955.17,4299.69
+28,income,Surplus liquid argon resold,4048.42,4297.96
+29,outcome,Emergency pizza for detector commissioning,4070.73,4060.95
+30,income,Conference travel reimbursement,4477.34,4778.7

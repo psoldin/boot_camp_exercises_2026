@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,income,Undergrad tuition for detector tour,5749.97,5946.63
+2,outcome,Emergency pizza for detector commissioning,5813.35,5793.26
+3,income,Undergrad tuition for detector tour,5407.46,5590.13
+4,income,Old photomultipliers sold on eBay,6389.33,6614.96
+5,outcome,PhD student stipend,5793.26,5465.2
+6,outcome,Emergency pizza for detector commissioning,6162.56,6135.42
+7,outcome,Optical fiber spools,6108.7,5737.75
+8,income,Patent royalties (calorimeter design),5658.96,5854.44
+9,income,Patent royalties (calorimeter design),5787.39,6016.72
+10,outcome,Cherenkov radiator tiles,6190.69,5999.97
+11,outcome,Emergency pizza for detector commissioning,5799.39,5787.39
+12,income,DFG grant disbursement,6150.03,6271.12
+13,income,ERC starting grant tranche,5959.36,6150.03
+14,outcome,Vacuum pump repair,6479.47,6093.46
+15,outcome,Magnet quench cleanup,6093.46,5813.35
+16,income,Scrap copper from decommissioned magnet,6172.34,6389.33
+17,income,Industry sponsorship Acme Cryogenics,6026.37,6190.69
+18,outcome,Liquid argon refill,5786.61,5430.66
+19,outcome,Emergency pizza for detector commissioning,6135.42,6108.7
+20,outcome,High-voltage power supplies,6614.96,6162.56
+21,outcome,Superconducting cable,5946.63,5786.61
+22,income,Conference travel reimbursement,5465.2,5658.96
+23,income,Surplus liquid argon resold,5854.44,6039.76
+24,outcome,Emergency pizza for detector commissioning,6039.76,6026.37
+25,income,ERC starting grant tranche,5590.13,5799.39
+26,income,BMBF funding installment,5737.75,5959.36
+27,outcome,Emergency pizza for detector commissioning,5430.66,5407.46
+28,income,Scrap copper from decommissioned magnet,6016.72,6189.8
+29,outcome,Emergency pizza for detector commissioning,6189.8,6172.34
+30,income,Undergrad tuition for detector tour,6271.12,6479.47

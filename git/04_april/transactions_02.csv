@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,outcome,Tungsten absorber plates,5068.66,4920.04
+2,income,Surplus liquid argon resold,4841.64,5029.44
+3,outcome,Superconducting cable,5402.91,5171.43
+4,outcome,Vacuum pump repair,5152.01,4823.48
+5,income,ERC starting grant tranche,5223.33,5406.3
+6,income,Patent royalties (calorimeter design),5171.43,5427.58
+7,outcome,FPGA readout boards,5406.3,5176.09
+8,income,CERN collaboration rebate,4701.16,4919.9
+9,income,Won the institute bake sale,4582.82,4841.64
+10,income,Conference travel reimbursement,4833.67,5068.66
+11,outcome,Cryostat maintenance,5029.44,4860.05
+12,outcome,Magnet quench cleanup,5280.74,4962.82
+13,income,Patent royalties (calorimeter design),4860.05,5015.74
+14,outcome,Emergency pizza for detector commissioning,5117.11,5092.03
+15,outcome,Replacement for dropped Dewar,5588.09,5280.74
+16,income,Won the institute bake sale,4914.68,5117.11
+17,outcome,Emergency pizza for detector commissioning,5015.74,4992.83
+18,income,Won the institute bake sale,4962.82,5200.09
+19,income,Scrap copper from decommissioned magnet,4578.86,4701.16
+20,outcome,Cherenkov radiator tiles,4940.03,4697.37
+21,income,Undergrad tuition for detector tour,4992.83,5223.33
+22,outcome,Replacement for dropped Dewar,4697.37,4383.7
+23,outcome,Replacement for dropped Dewar,4823.48,4594.83
+24,outcome,Magnet quench cleanup,5092.03,4833.67
+25,income,Conference travel reimbursement,4919.9,5152.01
+26,outcome,Emergency pizza for detector commissioning,4594.83,4582.82
+27,income,Won the institute bake sale,4383.7,4578.86
+28,outcome,Cherenkov radiator tiles,5200.09,4914.68
+29,income,ERC starting grant tranche,5176.09,5402.91
+30,income,ERC starting grant tranche,5427.58,5588.09

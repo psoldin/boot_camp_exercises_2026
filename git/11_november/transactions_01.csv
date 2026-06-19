@@ -1,0 +1,31 @@
+id,type,reason,balance_before,balance_after
+1,income,DFG grant disbursement,-19120.53,-18888.87
+2,outcome,Calibration laser system,-17576.87,-17967.51
+3,outcome,PhD student stipend,-19178.57,-19394.95
+4,income,Won the institute bake sale,-19279.12,-19011.44
+5,outcome,Emergency pizza for detector commissioning,-17556.87,-17576.87
+6,outcome,Replacement for dropped Dewar,-18570.16,-18977.59
+7,outcome,DAQ server cluster,-18977.59,-19400.07
+8,outcome,DAQ server cluster,-19301.13,-19723.8
+9,outcome,Clean room consumables,-18253.25,-18514.62
+10,income,Old photomultipliers sold on eBay,-19619.87,-19336.61
+11,income,Old photomultipliers sold on eBay,-19039.06,-18765.7
+12,outcome,Superconducting cable,-18382.54,-18675.74
+13,income,BMBF funding installment,-19400.07,-19301.13
+14,outcome,FPGA readout boards,-16999.98,-17414.53
+15,income,Old photomultipliers sold on eBay,-18460.46,-18253.25
+16,outcome,FPGA readout boards,-18162.15,-18460.46
+17,outcome,Lead bricks for shielding,-17749.94,-18162.15
+18,outcome,Clean room consumables,-18765.7,-19199.97
+19,income,DFG grant disbursement,-19316.72,-19039.06
+20,income,DFG grant disbursement,-18514.62,-18382.54
+21,outcome,Lead bricks for shielding,-17136.24,-17556.87
+22,income,CERN collaboration rebate,-17414.53,-17136.24
+23,income,Undergrad tuition for detector tour,-19394.95,-19279.12
+24,income,Old photomultipliers sold on eBay,-17967.51,-17749.94
+25,income,DFG grant disbursement,-19723.8,-19619.87
+26,income,BMBF funding installment,-19336.61,-19178.57
+27,outcome,Cryostat maintenance,-19011.44,-19384.59
+28,income,BMBF funding installment,-19384.59,-19120.53
+29,outcome,Magnet quench cleanup,-18888.87,-19316.72
+30,income,CERN collaboration rebate,-18675.74,-18570.16
